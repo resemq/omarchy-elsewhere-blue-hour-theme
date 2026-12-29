@@ -1,0 +1,36 @@
+# Blue Hour
+# Harbour lamps at dusk over near-black: amber leads, harbour blue follows.
+mode = "dark"
+
+accent = "#ffb14a"
+selection = "#463520"
+muted = "#8a8d90"
+
+background = "#151617"
+dark_background = "#0f1011"
+darker_background = "#09090a"
+lighter_background = "#1c1e1f"
+
+foreground = "#ededea"
+dark_foreground = "#a0a3a5"
+light_foreground = "#d4d5d3"
+bright_foreground = "#ffffff"
+
+red = "#ff6f61"
+yellow = "#ffd06b"
+orange = "#ff9a82"
+green = "#8fd8c4"
+cyan = "#52d3cd"
+blue = "#6db5ff"
+magenta = "#d99ae8"
+brown = "#b8926f"
+
+bright_red = "#ff9084"
+bright_yellow = "#ffde94"
+bright_green = "#a6e5a8"
+bright_cyan = "#82e4df"
+bright_blue = "#6db5ff"
+bright_magenta = "#e6b8f0"
+
+hyprland_active_border = "rgba(ffb14aff) rgba(ff7a4dff) 45deg"
+hyprland_inactive_border = "rgba(ffffff1f)"
